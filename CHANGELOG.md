@@ -1,3 +1,9 @@
+## 2.2.1
+
+- **Swift Package Manager:** the minimum iOS version is now **15.0** (was 13.0), matching `webengage-ios-sdk` 2.1.3 and later, which SPM resolves by default and which requires iOS 15. Apps whose deployment target is already 15.0 or higher see no change. Apps on iOS 13 or 14 that use SPM should stay on 2.2.0.
+- **CocoaPods:** no change; the minimum stays iOS 13.0.
+- No Dart API changes. No Android changes.
+
 ## 2.2.0
 
 - **Android Gradle Plugin 9:** supports built-in Kotlin. The plugin applies the Kotlin Gradle Plugin only on AGP 8 and earlier, or when the app sets `android.builtInKotlin=false`, so apps can build with `android.builtInKotlin=true` (Flutter 3.47+). Apps on AGP 7 and 8 keep working as before.
